@@ -9,11 +9,6 @@
 # Commit Message
 > [커밋 유형] : 커밋 사항 요약 <br>
 > - 구체적인 커밋 내용...
-- 예시
-> Feat : CardModal 기능 추가 <br>
-> - 메뉴 온/오프 기능 추가
-> - API에서 card 데이터 적용
-> - 댓글 작성 기능 추가
 
 ## Commit Type(대소문자 꼭 구분)
 >- Feat : 새 기능 추가 및 변경
@@ -21,6 +16,12 @@
 >- Fix : 오류 수정
 >- Style : css, Resource 등의 추가 및 수정
 >- Docs : README.md, tsconfig 등의 수정
+
+## 예시
+> Feat : CardModal 기능 추가 <br>
+> - 메뉴 온/오프 기능 추가
+> - API에서 card 데이터 적용
+> - 댓글 작성 기능 추가
 
 # Branch
 - 항상 dev 브랜치에서 ```git checkout -b (브랜치명)```으로 브랜치 생성할 것
